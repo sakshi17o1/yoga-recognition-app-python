@@ -1,1 +1,1 @@
-# yoga-recognition-app-python
+# yoga-pose-recognition-app-python
